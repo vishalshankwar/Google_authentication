@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Googlesinin Firebase</string>
+    <string name="client_id">385776187534-sif45qkouq5dckgckeb68sppdh4e0g4t.apps.googleusercontent.com</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

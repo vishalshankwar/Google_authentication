@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="#58A958">
+
+    <ImageView
+        android:id="@+id/imgProfile"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/ic_launcher_foreground"
+        android:layout_marginBottom="16dp"
+        android:background="#FFFFFF"
+        android:padding="10dp"
+        android:scaleType="centerCrop" />
+
+    <TextView
+        android:id="@+id/tvName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="name"
+        android:textSize="20sp"
+        android:textColor="#000"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvEmail"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="email"
+        android:textSize="16sp"
+        android:textColor="#000" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="not verified"
+        android:textSize="14sp"
+        android:textColor="#333"
+        android:layout_marginBottom="40dp" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_gravity="center"
+        >
+
+    <Button
+        android:id="@+id/btnGoogleSignIn"
+        android:layout_width="wrap_content"
+        android:layout_height="50dp"
+        android:text="Sign Google"
+        android:textSize="18sp"
+        android:textColor="#000"
+        android:layout_marginStart="20dp"
+        android:layout_marginBottom="100dp" />
+    <Button
+        android:id="@+id/btnFacebook"
+        android:layout_width="wrap_content"
+        android:layout_height="50dp"
+        android:text="Sign Facebook"
+        android:layout_marginStart="10dp"
+        android:textSize="15sp"
+        android:textColor="#000"
+        android:layout_marginBottom="100dp" />
+
+</LinearLayout>
+    <Button
+        android:id="@+id/btnSignOut"
+        android:layout_width="110dp"
+        android:layout_height="45dp"
+        android:text="Sign Out"
+        android:backgroundTint="#6A0DAD"
+        android:textColor="#FFF" />
+
+
+
+</LinearLayout>
